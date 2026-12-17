@@ -2,11 +2,6 @@
 
 A collaborative full-stack project built by three developers.
 
-## Technologies
-
-- HTML, CSS, JavaScript
-- Python Flask
-- SQLite
 
 ## Team
 
