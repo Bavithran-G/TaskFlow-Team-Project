@@ -1,6 +1,6 @@
 # TaskFlow - Team Task Manager
 
-A collaborative full-stack project built by three developers.
+A collaborative full-stack project built by three developers added by guru anna ,bavithran and dharsini.
 
 ரொம்ப நன்றி 
 ## Team
