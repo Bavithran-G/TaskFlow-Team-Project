@@ -2,12 +2,7 @@
 
 A collaborative full-stack project built by three developers.
 
-## Technologies
-
-- HTML, CSS, JavaScript
-- Python Flask
-- SQLite
-
+ரொம்ப நன்றி 
 ## Team
 
 - Developer 1: Frontend
