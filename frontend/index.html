@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TaskFlow</title>
+</head>
+<body>
+    <h1>TaskFlow Manager</h1>
+    <input id="task" placeholder="Enter task">
+    <button onclick="addTask()">Add Task</button>
+    <ul id="tasks"></ul>
+
+    <script>
+    function addTask() {
+        const task = document.getElementById("task").value;
+        if (!task.trim()) return;
+        const li = document.createElement("li");
+        li.textContent = task;
+        document.getElementById("tasks").appendChild(li);
+    }
+    </script>
+</body>
+</html>
